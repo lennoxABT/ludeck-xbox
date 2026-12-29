@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Xbox dashboard: this is how yours would look</title>
+<meta name="description" content="Type your gamertag and watch your games break out of the wall to form it.">
+<link rel="canonical" href="https://lennoxabt.github.io/ludeck-xbox/dashboard/">
+<link rel="alternate" hreflang="en" href="https://lennoxabt.github.io/ludeck-xbox/dashboard/"><link rel="alternate" hreflang="de" href="https://lennoxabt.github.io/ludeck-xbox/de/dashboard/"><link rel="alternate" hreflang="x-default" href="https://lennoxabt.github.io/ludeck-xbox/dashboard/">
+<meta property="og:type" content="website"><meta property="og:title" content="Your Xbox dashboard: this is how yours would look">
+<meta property="og:description" content="Type your gamertag and watch your games break out of the wall to form it.">
+<meta property="og:image" content="https://lennoxabt.github.io/ludeck-xbox/site/share.jpg"><meta property="og:url" content="https://lennoxabt.github.io/ludeck-xbox/dashboard/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#030406">
+<link rel="icon" href="../site/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../site/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site/site.css">
+<script>if (window.WebGL2RenderingContext && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('is-live');</script>
+</head>
+<body class="yours">
+<header class="top">
+    <a class="word" href="../">ludeck</a>
+    <nav>
+        <a href="../#trailer">Video</a>
+        <a href="https://github.com/lennoxABT/ludeck-xbox">GitHub</a>
+        <a href="../de/dashboard/" hreflang="de" lang="de">Deutsch</a>
+        <a class="tab" href="../dashboard/" aria-current="page">Your Xbox dashboard</a>
+    </nav>
+</header>
+
+<main>
+    <div class="ask">
+        <h1>This is how yours would look.</h1>
+        <p>Type your gamertag and watch the wall.</p>
+        <form>
+            <input name="tag" maxlength="15" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-label="Your gamertag" placeholder="Your gamertag">
+        </form>
+        <p class="calls"><a class="call" href="https://github.com/lennoxABT/ludeck-xbox/releases/latest/download/Ludeck.exe">Download Ludeck</a> <button type="button" class="call is-quiet" data-link data-done="Copied">Copy link</button></p>
+        <p class="small">A preview with sample games. In Ludeck they are your own. What you type stays in your browser.</p>
+    </div>
+    <div class="window">
+        <canvas aria-hidden="true"></canvas>
+        <p class="name" aria-live="polite"><b>Player One</b></p>
+    </div>
+</main>
+
+<script src="../site/wall.js"></script>
+<script src="../site/site.js" data-covers="../site/covers-small.webp ../site/covers.webp"></script>
+</body>
+</html>

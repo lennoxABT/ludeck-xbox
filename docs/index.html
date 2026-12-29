@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ludeck: all your Xbox games, all around you</title>
+<meta name="description" content="A free Xbox dashboard for your own computer: games, achievements, gamerscore, captures, and stats with a history.">
+<link rel="canonical" href="https://lennoxabt.github.io/ludeck-xbox/">
+<link rel="alternate" hreflang="en" href="https://lennoxabt.github.io/ludeck-xbox/"><link rel="alternate" hreflang="de" href="https://lennoxabt.github.io/ludeck-xbox/de/"><link rel="alternate" hreflang="x-default" href="https://lennoxabt.github.io/ludeck-xbox/">
+<meta property="og:type" content="website"><meta property="og:title" content="Ludeck: all your Xbox games, all around you">
+<meta property="og:description" content="A free Xbox dashboard for your own computer: games, achievements, gamerscore, captures, and stats with a history.">
+<meta property="og:image" content="https://lennoxabt.github.io/ludeck-xbox/site/share.jpg"><meta property="og:url" content="https://lennoxabt.github.io/ludeck-xbox/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#030406">
+<link rel="icon" href="./site/logo.svg" type="image/svg+xml">
+<link rel="preload" href="./site/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./site/site.css">
+<script>if (window.WebGL2RenderingContext && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('is-live');</script>
+</head>
+<body>
+<header class="top">
+    <a class="word" href="./">ludeck</a>
+    <nav>
+        <a href="./#trailer">Video</a>
+        <a href="https://github.com/lennoxABT/ludeck-xbox">GitHub</a>
+        <a href="./de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="tab" href="./dashboard/">Your Xbox dashboard</a>
+    </nav>
+</header>
+
+<main>
+<section class="stage">
+<div class="pin">
+    <canvas aria-hidden="true"></canvas>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="say">
+        <h1>All your Xbox games, all around you.</h1>
+        <div><a class="call" href="https://github.com/lennoxABT/ludeck-xbox/releases/latest/download/Ludeck.exe" data-then="get">Download Ludeck</a>
+        <p>Free for Windows 10 and 11</p></div>
+    </div>
+    <div class="life">
+        <h2>Your Xbox life at a glance.</h2>
+        <dl>
+            <div><dt>Games</dt><dd>247</dd></div>
+            <div><dt>Hours</dt><dd>5,171</dd></div>
+            <div><dt>Gamerscore</dt><dd>45,386</dd></div>
+            <div><dt>Achievements</dt><dd>2,038</dd></div>
+        </dl>
+    </div>
+</div>
+</section>
+
+<section class="big">
+    <div><h2>Every game opens with your screenshot.</h2>
+    <p>With your playtime, your progress and your notes.</p></div>
+    <picture>
+        <source media="(max-width: 700px)" srcset="./images/game-phone.jpg" width="780" height="1688">
+        <img src="./images/game-open.jpg" width="1920" height="1080" alt="A game's page in Ludeck with the player's own screenshot as the backdrop" loading="lazy">
+    </picture>
+</section>
+
+<section class="two">
+    <div><img src="./images/library.jpg" width="1920" height="1080" alt="The library as a wall of covers" loading="lazy">
+    <h2>All your games on one wall.</h2>
+    <p>Search, filter and sort.</p></div>
+    <div><img src="./images/game-stats.jpg" width="1920" height="1080" alt="A game's stats with what changed in the last days" loading="lazy">
+    <h2>Stats with a history.</h2>
+    <p>You see what last week brought.</p></div>
+</section>
+
+<section class="trailer" id="trailer">
+    <h2>Ludeck in 17 seconds.</h2>
+    <div>
+        <video src="./site/trailer.mp4" poster="./site/trailer.jpg" width="1280" height="720" preload="none" playsinline></video>
+        <button type="button" aria-label="Play the video"></button>
+    </div>
+</section>
+
+<section class="get" id="get">
+    <div><h2>Free, and your data stays with you.</h2>
+    <p>Ludeck runs on your computer. No account with me, no ads, no tracking.</p>
+    <a class="call" href="https://github.com/lennoxABT/ludeck-xbox/releases/latest/download/Ludeck.exe">Download Ludeck</a> <a class="call is-quiet" href="https://github.com/lennoxABT/ludeck-xbox">Star it on GitHub</a></div>
+    <ol>
+        <li><b>Download</b> One file, nothing to install.</li>
+        <li><b>Double-click</b> Windows may not know the program yet: “More info”, then “Run anyway”.</li>
+        <li><b>Sign in with Xbox</b> Your password stays with Microsoft, and your games arrive by themselves. <a href="https://github.com/lennoxABT/ludeck-xbox/tree/main/open">See for yourself</a></li>
+    </ol>
+</section>
+</main>
+
+<footer>
+    <p>Made by <a href="https://github.com/lennoxABT">lennoxABT</a>. <a href="https://github.com/lennoxABT/ludeck-xbox/blob/main/LICENSE">Free to use, not to copy</a>. <a href="./de/" hreflang="de" lang="de">Diese Seite auf Deutsch</a></p>
+    <p>Not affiliated with Microsoft. Xbox is a trademark of Microsoft; the games' names, covers and pictures belong to their owners and are shown as they appear in a player's library.</p>
+    <p>This page sets no cookies and loads nothing from third parties. What you type stays in your browser. It is hosted by GitHub, which sees your IP address when you open it.</p>
+</footer>
+
+<script src="./site/wall.js"></script>
+<script src="./site/site.js" data-covers="./site/covers-small.webp ./site/covers.webp"></script>
+</body>
+</html>
