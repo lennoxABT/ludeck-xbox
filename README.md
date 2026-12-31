@@ -7,38 +7,54 @@ friends, keeps them in a local database, and remembers how your in-game stats ch
 
 **[See the website and try it with your gamertag](https://lennoxabt.github.io/ludeck-xbox/)**
 
-[![Watch the video: 17 seconds](docs/images/trailer.jpg)](https://lennoxabt.github.io/ludeck-xbox/#trailer)
+[![Watch the video: 27 seconds](docs/images/trailer.jpg)](https://lennoxabt.github.io/ludeck-xbox/#trailer)
 
 *[Deutsche Version](README.de.md)*
 
-![You stand inside your library: every cover turns around you, your name in the middle](docs/images/start.jpg)
+![Your profile: picture, name and numbers, and beside them the box of your years](docs/images/start.jpg)
 
-![Tap a number and the covers fly together: 247 games make a 247](docs/images/number.jpg)
+![Every year is a game of its own, with a cover, a back to read and a disc](docs/images/years.jpg)
 
-![A game opens with your own latest screenshot of it, as wide as the screen](docs/images/game.jpg)
+![A duel with a friend: two pictures joined with gold and silver, along the games both have](docs/images/friends.jpg)
 
-| Library | Game stats with history |
+| Library | Achievements |
 |---|---|
-| ![Library as a wall of covers](docs/images/library.jpg) | ![Stats of a game with what changed in the last days](docs/images/game-stats.jpg) |
+| ![The library: the chosen game fills the screen, its shelves in front of it](docs/images/library.jpg) | ![A game's rarest achievement as a gold coin, all others in a ring around it](docs/images/achievements.jpg) |
+
+| Timeline | Captures |
+|---|---|
+| ![The timeline: a pile of pictures that goes back into the past](docs/images/timeline.jpg) | ![Your screenshots on a huge curved screen](docs/images/captures.jpg) |
+
+| Leaderboard | A game |
+|---|---|
+| ![The leaderboard: everybody's picture on a pillar, a crown for the first](docs/images/board.jpg) | ![A game opens with your own latest screenshot of it, as wide as the screen](docs/images/game.jpg) |
 
 The name: *ludus*, Latin for game, and the deck you hold them in.
 
 ## What it does
 
-- **A start page you stand in:** your whole library turns around you as a tunnel of covers. Tap a number and they fly
-  together to form it: 247 games make a 247 of exactly 247 covers, your hours are made of your own screenshots.
+- **Your profile:** your numbers, your games, your career added up over all of them, your rarest achievements, and when
+  you play
+- **A box for your years:** every year is a game with a cover, a spine and a back to read. Turn the box by hand and take one
+  out. The next part is announced already
 - **Your screenshots as the stage:** every game opens with your latest picture of it, as wide as the screen
-- **Library:** all your games as a list or as covers, with search, filters, sorting, and export to CSV or JSON
+- **Library:** the game you choose fills the screen. Shelves for what you played last, what is almost done and what you
+  played most; below them all games with search, filters, sorting, and export to CSV or JSON. Arrow keys and an Xbox
+  controller work too
 - **Game stats:** what a game reports to Xbox (story progress, wins, distance, playtime), with a history of every change
 - **Time to beat:** how long the story, the extras and everything take others, and how far along you are. With a free
   [IGDB](https://www.igdb.com) key, pasted on the settings page; without one there is a link to HowLongToBeat
-- **Achievements:** every achievement with its rarity, a trophy case, and the games you have almost finished
-- **Timeline:** when you unlocked, finished and started what, with an activity calendar
-- **Captures:** your screenshots by date or by game, full screen and to download
-- **Friends:** who is online and what they are playing
+- **Achievements:** your rarest one of a game as a struck coin, all others around it, and your games on an orbit further
+  out. Beside it how rare each one is, when you got it and what is still open, the easiest first. Search by game or by
+  achievement
+- **Timeline:** a pile of pictures that goes back to your very first achievement, one for every time you played a game, with the days of each year below it
+- **Captures:** your screenshots on a huge curved screen, by day and night, colour or game, full screen and to download
+- **Friends:** a duel with each of them, game by game, gold where you lead and silver where they do. A weekly duel, and a
+  leaderboard that plays back your whole story
 - **Your own notes:** status, rating, finish date and notes for every game. A sync never overwrites them.
 - **Your look:** English or German, any accent colour, a moving, still or plain background,
   effects on or off
+- **Updates:** a new version says so itself, and one click brings it
 
 It updates itself in the background while it runs, and catches up when you start it again.
 
@@ -49,8 +65,10 @@ It updates itself in the background while it runs, and catches up when you start
 3. Ludeck opens in a window of its own. Click **Sign in with Xbox** and use the Microsoft account you play with. Your games arrive by themselves.
 
 Ludeck goes on beside the clock and keeps your games up to date; quit it there with the right mouse button. Prefer it as a tab
-in your browser? That is one click in the settings, which also say when a newer
-version is out. Your library stays when you replace the file.
+in your browser? That is one click in the settings.
+
+**You have version 1.0.0?** It cannot update itself yet: download the new file once and put it in the place of the old one. Your
+library stays. From now on a click is enough.
 
 ## Is that safe?
 
@@ -59,7 +77,8 @@ You type your password on Microsoft's own page; Ludeck never sees it and only re
 [at Microsoft](https://account.live.com/consent/Manage).
 
 Everything stays on your computer. Ludeck talks to Xbox, to the servers its pictures come from, once a day to GitHub to ask for a
-newer version, and to IGDB if you gave it a key for that. There is no account with me, no ads and no tracking. The **Sync** button makes a dated
+newer version, and to IGDB if you gave it a key for that. When there is a newer version, Ludeck says so: one click fetches it, checks it
+and starts it, and your library stays as it is. Nothing is fetched before you click. There is no account with me, no ads and no tracking. The **Sync** button makes a dated
 backup of your library once a day and keeps the last seven. Your sign-in is in the same folder, so don't pass it on.
 
 If you would rather not sign in, a free key from [OpenXBL](https://xbl.io) works too, with 150 requests an hour.
@@ -70,5 +89,5 @@ If you would rather not sign in, a free key from [OpenXBL](https://xbl.io) works
 
 ---
 
-© 2026 lennoxABT. Free to use, not to copy: [terms](LICENSE). Not affiliated with or endorsed by Microsoft or OpenXBL. Xbox is a
+Made with love by **[lennoxABT](https://github.com/lennoxABT)**. © 2026. Free to use, not to copy: [terms](LICENSE). Not affiliated with or endorsed by Microsoft or OpenXBL. Xbox is a
 trademark of Microsoft.

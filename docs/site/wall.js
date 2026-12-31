@@ -1,6 +1,6 @@
 // === wall.js ===
 // The website's stage: you stand inside a library, its covers turn around you, and they fly together into a
-// number or into the letters of a name. The app's start page in small (static/js/src/scene.js).
+// number or into the letters of a name.
 //
 // One WebGL canvas, one draw call: a tile is where it belongs plus an offset that springs back to nothing,
 // so whatever it is told next, it goes on from where it is. The loop sleeps when nobody has touched the page

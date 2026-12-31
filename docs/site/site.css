@@ -81,6 +81,8 @@ section p { margin-top: 0.9rem; font-size: 1.05rem; }
 footer { max-width: 62rem; padding: 7rem var(--edge) 3rem; font-size: 0.78rem; color: #8d95a6; }
 footer p + p { margin-top: 0.7rem; }
 footer a { color: #c9ced9; }
+footer .by { color: #e6e9ef; font-size: 1.15rem; font-weight: 600; }
+footer .by a { color: #fff; }
 
 /* ---- Your Xbox dashboard ---- */
 .yours { min-height: 100svh; background: radial-gradient(ellipse 60% 70% at 78% 50%, #0d1730, var(--black) 75%) fixed; }

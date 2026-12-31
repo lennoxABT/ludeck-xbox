@@ -68,11 +68,19 @@ def _where(endpoint: str, body: dict | None, xuid: str) -> tuple[str, int, dict 
             "stats": [{"name": "MinutesPlayed", "titleId": parts[-1]}],
         }
         return "https://userstats.xboxlive.com/batch", 2, one
+    # What a friend has: OpenXBL's addresses for it were never tried, so these two are Ludeck's own.
+    if parts[0] == "player" and parts[-1] == "games":
+        return f"https://achievements.xboxlive.com/users/xuid({parts[1]})/history/titles?maxItems=1000", 2, None
+    if parts[0] == "player" and parts[-1] == "unlocks":
+        asked = urlencode({"orderBy": "UnlockTime", "unlockedOnly": "true", "maxItems": 1000, **more})
+        return f"https://achievements.xboxlive.com/users/xuid({parts[1]})/achievements?{asked}", 4, None
     if parts[0] == "achievements":
-        # Version 4 has the player's progress and the rarity in one; an Xbox 360 game knows only version 1.
+        # Version 4 has the player's progress and the rarity in one; an Xbox 360 game knows only version 1, and there
+        # "achievements" are those the player has, "titleachievements" all there are.
         asked = urlencode({"titleId": parts[-1], "maxItems": 1000, **more})
-        version = 1 if parts[1] == "x360" else 4
-        return f"https://achievements.xboxlive.com/users/xuid({xuid})/achievements?{asked}", version, None
+        kind = "titleachievements" if parts[1] == "x360-all" else "achievements"
+        version = 1 if parts[1].startswith("x360") else 4
+        return f"https://achievements.xboxlive.com/users/xuid({xuid})/{kind}?{asked}", version, None
     raise ValueError(f"Nobody at Xbox answers {path}")
 
 

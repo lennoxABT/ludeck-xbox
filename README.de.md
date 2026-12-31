@@ -1,6 +1,6 @@
 # Ludeck
 
-**Deine Xbox-Spiele, Erfolge, Statistiken und Aufnahmen auf deinem eigenen Rechner.**
+**Deine Xbox-Spiele, Erfolge, Statistiken und Aufzeichnungen auf deinem eigenen Rechner.**
 
 Ludeck ist ein Xbox-Dashboard, das bei dir zu Hause läuft. Es holt deine Bibliothek, Erfolge, deinen Gamerscore,
 Screenshots und Freunde, speichert sie in einer lokalen Datenbank und merkt sich, wie sich deine Spielstatistiken
@@ -8,39 +8,55 @@ mit der Zeit verändern.
 
 **[Zur Website, dort kannst du es mit deinem Gamertag ausprobieren](https://lennoxabt.github.io/ludeck-xbox/de/)**
 
-[![Zum Video: 17 Sekunden](docs/images/trailer.jpg)](https://lennoxabt.github.io/ludeck-xbox/de/#trailer)
+[![Zum Video: 27 Sekunden](docs/images/trailer.jpg)](https://lennoxabt.github.io/ludeck-xbox/de/#trailer)
 
 *[English version](README.md)*
 
-![Du stehst mitten in deiner Bibliothek: Alle Cover drehen sich um dich, in der Mitte dein Name](docs/images/de/start.jpg)
+![Dein Profil: Bild, Name und Zahlen, daneben die Box deiner Jahre](docs/images/de/start.jpg)
 
-![Tippst du auf eine Zahl, fliegen die Cover zusammen: 247 Spiele bilden eine 247](docs/images/de/number.jpg)
+![Jedes Jahr ist ein eigenes Spiel, mit Cover, Rückseite zum Lesen und Disc](docs/images/de/years.jpg)
 
-![Ein Spiel öffnet mit deinem neuesten eigenen Screenshot, so breit wie der Bildschirm](docs/images/de/game.jpg)
+![Ein Duell mit einem Freund: zwei Bilder, mit Gold und Silber verbunden, entlang der gemeinsamen Spiele](docs/images/de/friends.jpg)
 
-| Bibliothek | Spielstatistiken mit Verlauf |
+| Bibliothek | Erfolge |
 |---|---|
-| ![Bibliothek als Wand aus Covern](docs/images/de/library.jpg) | ![Statistiken eines Spiels mit den Änderungen der letzten Tage](docs/images/de/game-stats.jpg) |
+| ![Die Bibliothek: Das gewählte Spiel füllt den Bildschirm, davor die Reihen](docs/images/de/library.jpg) | ![Der seltenste Erfolg eines Spiels als Goldmünze, alle anderen im Ring darum](docs/images/de/achievements.jpg) |
+
+| Zeitleiste | Aufzeichnungen |
+|---|---|
+| ![Die Zeitleiste: ein Stapel Bilder, der in die Vergangenheit reicht](docs/images/de/timeline.jpg) | ![Deine Screenshots auf einer riesigen gebogenen Leinwand](docs/images/de/captures.jpg) |
+
+| Bestenliste | Ein Spiel |
+|---|---|
+| ![Die Bestenliste: Jedes Profilbild steht auf einer Säule, der Erste trägt eine Krone](docs/images/de/board.jpg) | ![Ein Spiel öffnet mit deinem neuesten eigenen Screenshot, so breit wie der Bildschirm](docs/images/de/game.jpg) |
 
 Der Name: *ludus*, lateinisch für Spiel, und das Deck, in dem du sie sammelst.
 
 ## Was es kann
 
-- **Eine Startseite, in der du stehst:** Deine ganze Bibliothek dreht sich als Tunnel aus Covern um dich. Tippst du auf
-  eine Zahl, fliegen sie zusammen: 247 Spiele bilden eine 247 aus genau 247 Covern, deine Stunden bestehen aus deinen eigenen
-  Screenshots.
+- **Dein Profil:** deine Zahlen, deine Spiele, deine Karriere über alle zusammengezählt, deine seltensten Erfolge und wann du
+  spielst
+- **Eine Box für deine Jahre:** Jedes Jahr ist ein Spiel mit Cover, Rücken und Rückseite zum Lesen. Dreh die Box von Hand und
+  nimm eins heraus. Der nächste Teil ist schon angekündigt
 - **Deine Screenshots als Bühne:** Jedes Spiel öffnet mit deinem neuesten Bild daraus, so breit wie der Bildschirm
-- **Bibliothek:** alle Spiele als Liste oder Cover, mit Suche, Filtern, Sortierung und Export als CSV oder JSON
+- **Bibliothek:** Das Spiel, das du wählst, füllt den ganzen Bildschirm. Davor Reihen für zuletzt gespielt, fast geschafft
+  und am meisten gespielt, darunter alle Spiele mit Suche, Filtern, Sortierung und Export als CSV oder JSON. Geht auch mit
+  Pfeiltasten und Xbox-Controller
 - **Spielstatistiken:** was ein Spiel an Xbox meldet (Story-Fortschritt, Siege, Strecke, Spielzeit), mit Verlauf jeder Änderung
 - **Spieldauer:** wie lange andere für Story, Extras und alles brauchen und wo du gerade stehst. Mit einem kostenlosen
   Schlüssel von [IGDB](https://www.igdb.com), den du in den Einstellungen einfügst; ohne ihn mit Link zu HowLongToBeat
-- **Erfolge:** jeder Erfolg mit Seltenheit, ein Trophäenschrank und die Spiele, die du fast geschafft hast
-- **Zeitleiste:** wann du was freigeschaltet, beendet und angefangen hast, mit Aktivitätskalender
-- **Aufnahmen:** deine Screenshots nach Datum oder Spiel, im Vollbild und zum Herunterladen
-- **Freunde:** wer online ist und was gerade gespielt wird
+- **Erfolge:** dein seltenster eines Spiels als geprägte Münze, alle anderen im Kreis darum, und außen kreisen deine
+  Spiele. Daneben steht, wie selten jeder ist, wann du ihn geholt hast und was noch offen ist, die leichtesten zuerst.
+  Suche nach Spiel oder Erfolg
+- **Zeitleiste:** ein Stapel Bilder, der bis zu deinem allerersten Erfolg zurückreicht, eins für jedes Mal, wenn du ein Spiel gespielt hast, darunter die Tage jedes Jahres
+- **Aufzeichnungen:** deine Screenshots auf einer riesigen gebogenen Leinwand, nach Tag und Nacht, Farbe oder Spiel, im Vollbild
+  und zum Herunterladen
+- **Freunde:** ein Duell mit jedem, Spiel für Spiel, Gold wo du führst und Silber wo der andere führt. Dazu ein Wochenduell und
+  eine Bestenliste, die eure ganze Geschichte abspielt
 - **Eigene Notizen:** Status, Bewertung, Datum und Notizen zu jedem Spiel. Ein Abgleich überschreibt sie nie.
 - **Dein Design:** Deutsch oder Englisch, jede Akzentfarbe, bewegter, ruhiger oder einfarbiger Hintergrund,
   Effekte an oder aus
+- **Updates:** Eine neue Version meldet sich von selbst, ein Klick bringt sie
 
 Solange es läuft, aktualisiert es sich im Hintergrund. Beim nächsten Start holt es nach, was fehlt.
 
@@ -51,7 +67,10 @@ Solange es läuft, aktualisiert es sich im Hintergrund. Beim nächsten Start hol
 3. Ludeck öffnet sich in einem eigenen Fenster. Klick auf **Mit Xbox anmelden** und nimm das Microsoft-Konto, mit dem du spielst. Deine Spiele kommen von allein.
 
 Ludeck läuft neben der Uhr weiter und hält deine Spiele aktuell. Dort beendest du es auch, mit der rechten Maustaste. Lieber als Tab im
-Browser? Das stellst du in den Einstellungen um. Dort steht auch, wenn es eine neue Version gibt. Deine Bibliothek bleibt, wenn du die Datei austauschst.
+Browser? Das stellst du in den Einstellungen um.
+
+**Du hast Version 1.0.0?** Die kann sich noch nicht selbst aktualisieren: Lade die neue Datei einmal herunter und leg sie an die
+Stelle der alten. Deine Bibliothek bleibt. Ab dann reicht ein Klick.
 
 ## Ist das sicher?
 
@@ -60,7 +79,8 @@ Dein Passwort gibst du auf Microsofts eigener Seite ein. Ludeck sieht es nie und
 [bei Microsoft](https://account.live.com/consent/Manage).
 
 Alles bleibt auf deinem Rechner. Ludeck spricht mit Xbox, mit den Servern, von denen die Bilder kommen, einmal am Tag mit GitHub, um nach einer
-neuen Version zu fragen, und mit IGDB, wenn du dafür einen Schlüssel eingetragen hast. Es gibt kein Konto bei mir, keine Werbung und kein Tracking.
+neuen Version zu fragen, und mit IGDB, wenn du dafür einen Schlüssel eingetragen hast. Gibt es eine neue Version, sagt Ludeck Bescheid: Ein Klick
+lädt sie, prüft sie und startet sie, deine Bibliothek bleibt, wie sie ist. Ohne deinen Klick wird nichts geladen. Es gibt kein Konto bei mir, keine Werbung und kein Tracking.
 Der Knopf **Abgleichen** legt einmal am Tag eine Sicherung deiner Bibliothek an und behält die letzten sieben. Deine Anmeldung liegt im
 selben Ordner, gib ihn also nicht weiter.
 
@@ -72,5 +92,5 @@ Willst du dich nicht anmelden, geht auch ein kostenloser Schlüssel von [OpenXBL
 
 ---
 
-© 2026 lennoxABT. Benutzen ja, kopieren nein: [Bedingungen](LICENSE). Kein Produkt von Microsoft oder OpenXBL und nicht mit ihnen
+Mit Liebe gemacht von **[lennoxABT](https://github.com/lennoxABT)**. © 2026. Benutzen ja, kopieren nein: [Bedingungen](LICENSE). Kein Produkt von Microsoft oder OpenXBL und nicht mit ihnen
 verbunden. Xbox ist eine Marke von Microsoft.
