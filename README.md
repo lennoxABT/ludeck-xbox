@@ -7,7 +7,7 @@ friends, keeps them in a local database, and remembers how your in-game stats ch
 
 **[See the website and try it with your gamertag](https://lennoxabt.github.io/ludeck-xbox/)**
 
-[![Watch the video: 27 seconds](docs/images/trailer.jpg)](https://lennoxabt.github.io/ludeck-xbox/#trailer)
+[![Watch the video: 33 seconds](docs/images/trailer.jpg)](https://lennoxabt.github.io/ludeck-xbox/#trailer)
 
 *[Deutsche Version](README.de.md)*
 
@@ -29,6 +29,10 @@ friends, keeps them in a local database, and remembers how your in-game stats ch
 |---|---|
 | ![The leaderboard: everybody's picture on a pillar, a crown for the first](docs/images/board.jpg) | ![A game opens with your own latest screenshot of it, as wide as the screen](docs/images/game.jpg) |
 
+| With your controller | Settings |
+|---|---|
+| ![The library with a controller: white keys at the bottom say which button does what, LB and RB stand beside the pages](docs/images/controller.jpg) | ![The settings: beside them a controller that wears the picture of a game](docs/images/settings.jpg) |
+
 The name: *ludus*, Latin for game, and the deck you hold them in.
 
 ## What it does
@@ -37,10 +41,10 @@ The name: *ludus*, Latin for game, and the deck you hold them in.
   you play
 - **A box for your years:** every year is a game with a cover, a spine and a back to read. Turn the box by hand and take one
   out. The next part is announced already
-- **Your screenshots as the stage:** every game opens with your latest picture of it, as wide as the screen
+- **Your screenshots as the stage:** every game opens with your latest picture of it, as wide as the screen. It stays there
+  while you read
 - **Library:** the game you choose fills the screen. Shelves for what you played last, what is almost done and what you
-  played most; below them all games with search, filters, sorting, and export to CSV or JSON. Arrow keys and an Xbox
-  controller work too
+  played most; below them all games with search, filters, sorting, and export to CSV or JSON
 - **Game stats:** what a game reports to Xbox (story progress, wins, distance, playtime), with a history of every change
 - **Time to beat:** how long the story, the extras and everything take others, and how far along you are. With a free
   [IGDB](https://www.igdb.com) key, pasted on the settings page; without one there is a link to HowLongToBeat
@@ -52,8 +56,10 @@ The name: *ludus*, Latin for game, and the deck you hold them in.
 - **Friends:** a duel with each of them, game by game, gold where you lead and silver where they do. A weekly duel, and a
   leaderboard that plays back your whole story
 - **Your own notes:** status, rating, finish date and notes for every game. A sync never overwrites them.
-- **Your look:** English or German, any accent colour, a moving, still or plain background,
-  effects on or off
+- **With your controller:** all of Ludeck can be used with it, from the sofa too. At the bottom stands which button does what
+- **Your language:** English, German, Spanish, French, Italian, Polish or Brazilian Portuguese
+- **Your look:** any accent colour, and a controller that wears it, or one of your games. It turns to what you choose and does what
+  the one in your hands does
 - **Updates:** a new version says so itself, and one click brings it
 
 It updates itself in the background while it runs, and catches up when you start it again.
@@ -64,8 +70,8 @@ It updates itself in the background while it runs, and catches up when you start
 2. Double-click it. Windows may say it does not know the program yet: “More info”, then “Run anyway”.
 3. Ludeck opens in a window of its own. Click **Sign in with Xbox** and use the Microsoft account you play with. Your games arrive by themselves.
 
-Ludeck goes on beside the clock and keeps your games up to date; quit it there with the right mouse button. Prefer it as a tab
-in your browser? That is one click in the settings.
+Close the window and Ludeck goes on beside the clock, keeping your games up to date; quit it there with the right mouse button.
+Prefer it as a tab in your browser? That is one click in the settings.
 
 **You have version 1.0.0?** It cannot update itself yet: download the new file once and put it in the place of the old one. Your
 library stays. From now on a click is enough.
@@ -74,7 +80,8 @@ library stays. From now on a click is enough.
 
 You type your password on Microsoft's own page; Ludeck never sees it and only reads. How that works is there to be checked:
 **[the code of the sign-in](open)**. You can take the access back at any time, in Ludeck's settings or
-[at Microsoft](https://account.live.com/consent/Manage).
+[at Microsoft](https://account.live.com/consent/Manage). Once you have signed out, Ludeck shows your games to nobody until you
+sign in again.
 
 Everything stays on your computer. Ludeck talks to Xbox, to the servers its pictures come from, once a day to GitHub to ask for a
 newer version, and to IGDB if you gave it a key for that. When there is a newer version, Ludeck says so: one click fetches it, checks it
@@ -90,4 +97,5 @@ If you would rather not sign in, a free key from [OpenXBL](https://xbl.io) works
 ---
 
 Made with love by **[lennoxABT](https://github.com/lennoxABT)**. © 2026. Free to use, not to copy: [terms](LICENSE). Not affiliated with or endorsed by Microsoft or OpenXBL. Xbox is a
-trademark of Microsoft.
+trademark of Microsoft. The controller's 3D model is [“Xbox Elite Controller”](https://sketchfab.com/3d-models/xbox-elite-controller-32aad0ff25f7446b8afe649ea3cc9e43) by Rusfort,
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with our logo and colours.

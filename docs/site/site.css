@@ -100,6 +100,29 @@ footer .by a { color: #fff; }
 .name b { font-size: min(7.4rem, calc(150cqw / var(--len, 10))); font-weight: 700; line-height: 1; letter-spacing: -0.06em; color: #fff; white-space: nowrap; }
 .is-typing .name { opacity: 0; transform: scale(0.9); }
 
+/* ---- What's new: back through the versions, each with the picture of its time ---- */
+.top nav a[aria-current]:not(.tab) { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.45em; }
+.changes h1 { padding: 8.5rem var(--edge) 0; font-size: 4.9rem; }
+.version.version { padding: 0; overflow-x: clip; }
+.version + .version { margin-top: 4rem; }
+.changes h1 + .version { margin-top: -3rem; }
+.version img { -webkit-mask-image: linear-gradient(transparent, #000 24%, #000 58%, transparent 96%); mask-image: linear-gradient(transparent, #000 24%, #000 58%, transparent 96%); }
+.version > div { position: relative; margin-top: -11vw; padding: 0 var(--edge); }
+.version p { margin: 0; color: #d5dae4; font-weight: 500; }
+.version p b { margin-right: 0.5rem; color: #fff; font-weight: 700; }
+/* A picture less high than the others has no room for words on it. */
+.version.is-low img { -webkit-mask-image: linear-gradient(transparent, #000 24%, #000 80%, transparent); mask-image: linear-gradient(transparent, #000 24%, #000 80%, transparent); }
+.version.is-low > div { margin-top: 0; }
+.version h2 { max-width: 22ch; margin-top: 0.8rem; }
+.version ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1.7rem 3.5rem; margin: 2.8rem 0 0; padding: 0; list-style: none; }
+.version li b { display: block; color: #fff; font-weight: 650; }
+.changes .calls { display: flex; flex-wrap: wrap; gap: 0.6rem; padding: 6rem var(--edge) 0; }
+/* The picture goes by a little slower than its words, where the browser can do that by itself. */
+@supports (animation-timeline: view()) {
+    .is-live .version img { animation: goes-by linear both; animation-timeline: view(); }
+    @keyframes goes-by { from { transform: translateY(-3%) scale(1.04); } to { transform: translateY(5%) scale(1.04); } }
+}
+
 @media (max-width: 900px) {
     h2, .life h2 { font-size: 2.3rem; }
     .top { padding-block: 1.1rem; }
@@ -116,6 +139,9 @@ footer .by a { color: #fff; }
     .big.big { padding-top: 4rem; }
     .two, .get { grid-template-columns: 1fr; gap: 3rem; }
     .two h2 { font-size: 1.7rem; }
+    .changes h1 { padding-top: 6rem; font-size: 3.1rem; }
+    .changes h1 + .version { margin-top: 1rem; }
+    .version ul { gap: 1.3rem; margin-top: 2rem; }
     footer { padding-top: 5rem; }
     .yours main { grid-template-columns: 1fr; gap: 1.8rem; align-content: start; padding: 5.6rem var(--edge) 1.5rem; }
     .ask h1 { font-size: 2.7rem; }

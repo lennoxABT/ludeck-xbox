@@ -8,7 +8,7 @@ mit der Zeit verändern.
 
 **[Zur Website, dort kannst du es mit deinem Gamertag ausprobieren](https://lennoxabt.github.io/ludeck-xbox/de/)**
 
-[![Zum Video: 27 Sekunden](docs/images/trailer.jpg)](https://lennoxabt.github.io/ludeck-xbox/de/#trailer)
+[![Zum Video: 33 Sekunden](docs/images/trailer.jpg)](https://lennoxabt.github.io/ludeck-xbox/de/#trailer)
 
 *[English version](README.md)*
 
@@ -30,6 +30,10 @@ mit der Zeit verändern.
 |---|---|
 | ![Die Bestenliste: Jedes Profilbild steht auf einer Säule, der Erste trägt eine Krone](docs/images/de/board.jpg) | ![Ein Spiel öffnet mit deinem neuesten eigenen Screenshot, so breit wie der Bildschirm](docs/images/de/game.jpg) |
 
+| Mit dem Controller | Einstellungen |
+|---|---|
+| ![Die Bibliothek mit dem Controller: Weiße Tasten unten sagen, was sie tun, LB und RB stehen neben den Seiten](docs/images/de/controller.jpg) | ![Die Einstellungen: Daneben ein Controller, der das Bild eines Spiels trägt](docs/images/de/settings.jpg) |
+
 Der Name: *ludus*, lateinisch für Spiel, und das Deck, in dem du sie sammelst.
 
 ## Was es kann
@@ -38,10 +42,10 @@ Der Name: *ludus*, lateinisch für Spiel, und das Deck, in dem du sie sammelst.
   spielst
 - **Eine Box für deine Jahre:** Jedes Jahr ist ein Spiel mit Cover, Rücken und Rückseite zum Lesen. Dreh die Box von Hand und
   nimm eins heraus. Der nächste Teil ist schon angekündigt
-- **Deine Screenshots als Bühne:** Jedes Spiel öffnet mit deinem neuesten Bild daraus, so breit wie der Bildschirm
+- **Deine Screenshots als Bühne:** Jedes Spiel öffnet mit deinem neuesten Bild daraus, so breit wie der Bildschirm. Es bleibt
+  stehen, während du liest
 - **Bibliothek:** Das Spiel, das du wählst, füllt den ganzen Bildschirm. Davor Reihen für zuletzt gespielt, fast geschafft
-  und am meisten gespielt, darunter alle Spiele mit Suche, Filtern, Sortierung und Export als CSV oder JSON. Geht auch mit
-  Pfeiltasten und Xbox-Controller
+  und am meisten gespielt, darunter alle Spiele mit Suche, Filtern, Sortierung und Export als CSV oder JSON
 - **Spielstatistiken:** was ein Spiel an Xbox meldet (Story-Fortschritt, Siege, Strecke, Spielzeit), mit Verlauf jeder Änderung
 - **Spieldauer:** wie lange andere für Story, Extras und alles brauchen und wo du gerade stehst. Mit einem kostenlosen
   Schlüssel von [IGDB](https://www.igdb.com), den du in den Einstellungen einfügst; ohne ihn mit Link zu HowLongToBeat
@@ -54,8 +58,10 @@ Der Name: *ludus*, lateinisch für Spiel, und das Deck, in dem du sie sammelst.
 - **Freunde:** ein Duell mit jedem, Spiel für Spiel, Gold wo du führst und Silber wo der andere führt. Dazu ein Wochenduell und
   eine Bestenliste, die eure ganze Geschichte abspielt
 - **Eigene Notizen:** Status, Bewertung, Datum und Notizen zu jedem Spiel. Ein Abgleich überschreibt sie nie.
-- **Dein Design:** Deutsch oder Englisch, jede Akzentfarbe, bewegter, ruhiger oder einfarbiger Hintergrund,
-  Effekte an oder aus
+- **Mit dem Controller:** Ganz Ludeck lässt sich damit bedienen, auch vom Sofa aus. Unten steht, welche Taste was tut
+- **Deine Sprache:** Deutsch, Englisch, Spanisch, Französisch, Italienisch, Polnisch oder brasilianisches Portugiesisch
+- **Dein Design:** jede Akzentfarbe, und ein Controller, der sie trägt oder eines deiner Spiele. Er dreht sich zu dem, was du
+  einstellst, und macht mit, was du auf deinem drückst
 - **Updates:** Eine neue Version meldet sich von selbst, ein Klick bringt sie
 
 Solange es läuft, aktualisiert es sich im Hintergrund. Beim nächsten Start holt es nach, was fehlt.
@@ -66,8 +72,8 @@ Solange es läuft, aktualisiert es sich im Hintergrund. Beim nächsten Start hol
 2. Doppelklick darauf. Windows sagt vielleicht, dass es das Programm noch nicht kennt: „Weitere Informationen“, dann „Trotzdem ausführen“.
 3. Ludeck öffnet sich in einem eigenen Fenster. Klick auf **Mit Xbox anmelden** und nimm das Microsoft-Konto, mit dem du spielst. Deine Spiele kommen von allein.
 
-Ludeck läuft neben der Uhr weiter und hält deine Spiele aktuell. Dort beendest du es auch, mit der rechten Maustaste. Lieber als Tab im
-Browser? Das stellst du in den Einstellungen um.
+Schließt du das Fenster, läuft Ludeck neben der Uhr weiter und hält deine Spiele aktuell. Dort beendest du es auch, mit der rechten
+Maustaste. Lieber als Tab im Browser? Das stellst du in den Einstellungen um.
 
 **Du hast Version 1.0.0?** Die kann sich noch nicht selbst aktualisieren: Lade die neue Datei einmal herunter und leg sie an die
 Stelle der alten. Deine Bibliothek bleibt. Ab dann reicht ein Klick.
@@ -76,7 +82,8 @@ Stelle der alten. Deine Bibliothek bleibt. Ab dann reicht ein Klick.
 
 Dein Passwort gibst du auf Microsofts eigener Seite ein. Ludeck sieht es nie und liest nur. Wie das geht, kannst du nachprüfen:
 **[der Code der Anmeldung](open)**. Den Zugriff kannst du jederzeit zurücknehmen, in Ludecks Einstellungen oder
-[bei Microsoft](https://account.live.com/consent/Manage).
+[bei Microsoft](https://account.live.com/consent/Manage). Nach dem Abmelden zeigt Ludeck deine Spiele niemandem mehr, bis du dich
+wieder anmeldest.
 
 Alles bleibt auf deinem Rechner. Ludeck spricht mit Xbox, mit den Servern, von denen die Bilder kommen, einmal am Tag mit GitHub, um nach einer
 neuen Version zu fragen, und mit IGDB, wenn du dafür einen Schlüssel eingetragen hast. Gibt es eine neue Version, sagt Ludeck Bescheid: Ein Klick
@@ -93,4 +100,5 @@ Willst du dich nicht anmelden, geht auch ein kostenloser Schlüssel von [OpenXBL
 ---
 
 Mit Liebe gemacht von **[lennoxABT](https://github.com/lennoxABT)**. © 2026. Benutzen ja, kopieren nein: [Bedingungen](LICENSE). Kein Produkt von Microsoft oder OpenXBL und nicht mit ihnen
-verbunden. Xbox ist eine Marke von Microsoft.
+verbunden. Xbox ist eine Marke von Microsoft. Das 3D-Modell des Controllers ist [„Xbox Elite Controller“](https://sketchfab.com/3d-models/xbox-elite-controller-32aad0ff25f7446b8afe649ea3cc9e43)
+von Rusfort, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), mit unserem Logo und unseren Farben.
