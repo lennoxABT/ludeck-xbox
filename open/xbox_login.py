@@ -19,7 +19,7 @@ from urllib.parse import urlencode
 import httpx
 
 from config import XBOX_CLIENT_ID
-from database import get_setting, set_setting
+from database import get_secret, set_secret
 from i18n import _t
 from xbox_errors import SignInNeeded
 
@@ -96,18 +96,20 @@ async def keep(made: Pass) -> None:
     """From now on Ludeck asks Xbox with this pass."""
     global _refresh, _pass, _ended
     _refresh, _pass, _ended = made.refresh, made, False
-    await set_setting("xbox_refresh", _refresh)
+    await set_secret("xbox_refresh", _refresh)
 
 
 async def recall() -> None:
     global _refresh, _pass, _ended
-    _refresh, _pass, _ended = await get_setting("xbox_refresh") or "", None, False
+    kept = await get_secret("xbox_refresh")
+    # If nobody can read it here (the library was carried to another computer), it is as if it had run out.
+    _refresh, _pass, _ended = "elsewhere" if kept is None else kept, None, kept is None
 
 
 async def forget() -> None:
     global _refresh, _pass, _ended
     _refresh, _pass, _ended = "", None, False
-    await set_setting("xbox_refresh", "")
+    await set_secret("xbox_refresh", "")
 
 
 async def current(anew: bool = False) -> Pass:
@@ -129,7 +131,7 @@ async def current(anew: bool = False) -> Pass:
         _pass = made
         if token.get("refresh_token") and token["refresh_token"] != _refresh:
             _refresh = token["refresh_token"]
-            await set_setting("xbox_refresh", _refresh)
+            await set_secret("xbox_refresh", _refresh)
         log.info("The pass for Xbox is renewed")
         return made
 

@@ -13,7 +13,7 @@ from urllib.parse import parse_qs, urlencode, urlparse
 import httpx
 
 import xbox_login
-from config import API_LANGUAGE, DIRECT_WINDOW
+from config import API_LANGUAGE, CLIPS_AT_ONCE, DIRECT_WINDOW
 from database import note_direct_call
 from i18n import _t
 from xbox_errors import RateLimitExceeded, XboxBusy
@@ -49,15 +49,23 @@ def _where(endpoint: str, body: dict | None, xuid: str) -> tuple[str, int, dict 
     more = {k: v[0] for k, v in parse_qs(query).items() if k == "continuationToken"}
     if parts[0] == "account":
         return "https://profile.xboxlive.com/users/me/profile/settings?settings=Gamertag,GameDisplayPicRaw", 3, None
-    if parts[0] == "titles":
-        decoration = "achievement,image,scid,gamepass,titlehistory"
-        return f"https://titlehub.xboxlive.com/users/xuid({xuid})/titles/titlehistory/decoration/{decoration}", 2, None
+    # What a friend has: OpenXBL's addresses for it were never tried, so /player/… are Ludeck's own.
+    if parts[0] == "titles" or (parts[0] == "player" and parts[-1] == "titles"):
+        whose, decoration = parts[1] if parts[0] == "player" else xuid, "achievement,image,scid,gamepass,titlehistory"
+        return f"https://titlehub.xboxlive.com/users/xuid({whose})/titles/titlehistory/decoration/{decoration}", 2, None
     if parts[0] == "friends":
         decoration = "detail,preferredColor,presenceDetail,multiplayerSummary"
         return f"https://peoplehub.xboxlive.com/users/me/people/social/decoration/{decoration}", 5, None
     if path == "/dvr/screenshots":
         asked = urlencode({"maxItems": 100, **more})
         return f"https://screenshotsmetadata.xboxlive.com/users/me/screenshots?{asked}", 5, None
+    if path == "/dvr/gameclips":
+        asked = body or {}
+        which = f"OwnerXuid eq {xuid}" + (f" and localId eq '{asked['only']}'" if asked.get("only") else "")
+        search = {"max": CLIPS_AT_ONCE, "skip": asked.get("skip", 0), "query": which}
+        if asked.get("token"):
+            search["continuationToken"] = asked["token"]
+        return "https://mediahub.xboxlive.com/gameclips/search", 3, search
     if path == "/player/stats":
         return "https://userstats.xboxlive.com/batch", 2, body
     if path.startswith("/achievements/stats/"):
@@ -68,7 +76,6 @@ def _where(endpoint: str, body: dict | None, xuid: str) -> tuple[str, int, dict 
             "stats": [{"name": "MinutesPlayed", "titleId": parts[-1]}],
         }
         return "https://userstats.xboxlive.com/batch", 2, one
-    # What a friend has: OpenXBL's addresses for it were never tried, so these two are Ludeck's own.
     if parts[0] == "player" and parts[-1] == "games":
         return f"https://achievements.xboxlive.com/users/xuid({parts[1]})/history/titles?maxItems=1000", 2, None
     if parts[0] == "player" and parts[-1] == "unlocks":

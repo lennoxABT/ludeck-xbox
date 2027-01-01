@@ -18,6 +18,8 @@ mit der Zeit verändern.
 
 ![Ein Duell mit einem Freund: zwei Bilder, mit Gold und Silber verbunden, entlang der gemeinsamen Spiele](docs/images/de/friends.jpg)
 
+![Das Profil eines Freundes: Bild, Zahlen und die Box der Jahre, in der eigenen Farbe](docs/images/de/friend.jpg)
+
 | Bibliothek | Erfolge |
 |---|---|
 | ![Die Bibliothek: Das gewählte Spiel füllt den Bildschirm, davor die Reihen](docs/images/de/library.jpg) | ![Der seltenste Erfolg eines Spiels als Goldmünze, alle anderen im Ring darum](docs/images/de/achievements.jpg) |
@@ -42,6 +44,8 @@ Der Name: *ludus*, lateinisch für Spiel, und das Deck, in dem du sie sammelst.
   spielst
 - **Eine Box für deine Jahre:** Jedes Jahr ist ein Spiel mit Cover, Rücken und Rückseite zum Lesen. Dreh die Box von Hand und
   nimm eins heraus. Der nächste Teil ist schon angekündigt
+- **Ein Bild zum Teilen:** Ein Jahr aus der Box oder gleich alle als Bild speichern, quer oder fürs Handy. Hochgeladen wird
+  nichts
 - **Deine Screenshots als Bühne:** Jedes Spiel öffnet mit deinem neuesten Bild daraus, so breit wie der Bildschirm. Es bleibt
   stehen, während du liest
 - **Bibliothek:** Das Spiel, das du wählst, füllt den ganzen Bildschirm. Davor Reihen für zuletzt gespielt, fast geschafft
@@ -53,10 +57,11 @@ Der Name: *ludus*, lateinisch für Spiel, und das Deck, in dem du sie sammelst.
   Spiele. Daneben steht, wie selten jeder ist, wann du ihn geholt hast und was noch offen ist, die leichtesten zuerst.
   Suche nach Spiel oder Erfolg
 - **Zeitleiste:** ein Stapel Bilder, der bis zu deinem allerersten Erfolg zurückreicht, eins für jedes Mal, wenn du ein Spiel gespielt hast, darunter die Tage jedes Jahres
-- **Aufzeichnungen:** deine Screenshots auf einer riesigen gebogenen Leinwand, nach Tag und Nacht, Farbe oder Spiel, im Vollbild
+- **Aufzeichnungen:** deine Screenshots und Clips auf einer riesigen gebogenen Leinwand, nach Tag und Nacht, Farbe oder Spiel, im Vollbild
   und zum Herunterladen
 - **Freunde:** ein Duell mit jedem, Spiel für Spiel, Gold wo du führst und Silber wo der andere führt. Dazu ein Wochenduell und
-  eine Bestenliste, die eure ganze Geschichte abspielt
+  eine Bestenliste, die eure ganze Geschichte abspielt. Und jeder Freund hat ein Profil wie du, mit seinen Spielen und einer
+  Box seiner Jahre
 - **Eigene Notizen:** Status, Bewertung, Datum und Notizen zu jedem Spiel. Ein Abgleich überschreibt sie nie.
 - **Mit dem Controller:** Ganz Ludeck lässt sich damit bedienen, auch vom Sofa aus. Unten steht, welche Taste was tut
 - **Deine Sprache:** Deutsch, Englisch, Spanisch, Französisch, Italienisch, Polnisch oder brasilianisches Portugiesisch
@@ -89,7 +94,8 @@ Alles bleibt auf deinem Rechner. Ludeck spricht mit Xbox, mit den Servern, von d
 neuen Version zu fragen, und mit IGDB, wenn du dafür einen Schlüssel eingetragen hast. Gibt es eine neue Version, sagt Ludeck Bescheid: Ein Klick
 lädt sie, prüft sie und startet sie, deine Bibliothek bleibt, wie sie ist. Ohne deinen Klick wird nichts geladen. Es gibt kein Konto bei mir, keine Werbung und kein Tracking.
 Der Knopf **Abgleichen** legt einmal am Tag eine Sicherung deiner Bibliothek an und behält die letzten sieben. Deine Anmeldung liegt im
-selben Ordner, gib ihn also nicht weiter.
+selben Ordner, und Windows verschlüsselt sie: Nur du an diesem Rechner kannst sie lesen. Deine Spiele und Notizen sind nicht verschlüsselt,
+gib den Ordner also nicht weiter.
 
 Willst du dich nicht anmelden, geht auch ein kostenloser Schlüssel von [OpenXBL](https://xbl.io), mit 150 Abfragen pro Stunde.
 

@@ -100,6 +100,18 @@ footer .by a { color: #fff; }
 .name b { font-size: min(7.4rem, calc(150cqw / var(--len, 10))); font-weight: 700; line-height: 1; letter-spacing: -0.06em; color: #fff; white-space: nowrap; }
 .is-typing .name { opacity: 0; transform: scale(0.9); }
 
+/* ---- Privacy: only to be read ---- */
+.plain main { max-width: 52rem; padding: 8.5rem var(--edge) 0; }
+.plain h1 { font-size: 4.9rem; }
+.plain .lead { margin-top: 2rem; font-size: 1.35rem; line-height: 1.5; color: #fff; }
+.plain main section { margin-top: 3.6rem; padding: 0; }
+.plain h2 { font-size: 1.9rem; }
+.plain section p, .plain li { color: #d5dae4; }
+.plain ul, .plain ol { margin: 1.1rem 0; padding-left: 1.3rem; }
+.plain li + li { margin-top: 0.6rem; }
+.plain li b { color: #fff; font-weight: 650; }
+.plain code { font-size: 0.94em; }
+
 /* ---- What's new: back through the versions, each with the picture of its time ---- */
 .top nav a[aria-current]:not(.tab) { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.45em; }
 .changes h1 { padding: 8.5rem var(--edge) 0; font-size: 4.9rem; }
@@ -140,6 +152,9 @@ footer .by a { color: #fff; }
     .two, .get { grid-template-columns: 1fr; gap: 3rem; }
     .two h2 { font-size: 1.7rem; }
     .changes h1 { padding-top: 6rem; font-size: 3.1rem; }
+    .plain main { padding-top: 6rem; }
+    .plain h1 { font-size: 3.1rem; }
+    .plain h2 { font-size: 1.7rem; }
     .changes h1 + .version { margin-top: 1rem; }
     .version ul { gap: 1.3rem; margin-top: 2rem; }
     footer { padding-top: 5rem; }

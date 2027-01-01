@@ -17,6 +17,8 @@ friends, keeps them in a local database, and remembers how your in-game stats ch
 
 ![A duel with a friend: two pictures joined with gold and silver, along the games both have](docs/images/friends.jpg)
 
+![A friend's profile: their picture, their numbers and the box of their years, in their own colour](docs/images/friend.jpg)
+
 | Library | Achievements |
 |---|---|
 | ![The library: the chosen game fills the screen, its shelves in front of it](docs/images/library.jpg) | ![A game's rarest achievement as a gold coin, all others in a ring around it](docs/images/achievements.jpg) |
@@ -41,6 +43,8 @@ The name: *ludus*, Latin for game, and the deck you hold them in.
   you play
 - **A box for your years:** every year is a game with a cover, a spine and a back to read. Turn the box by hand and take one
   out. The next part is announced already
+- **A picture to share:** a single year out of the box, or all of it, saved as a picture, wide or for a phone. Nothing is
+  uploaded
 - **Your screenshots as the stage:** every game opens with your latest picture of it, as wide as the screen. It stays there
   while you read
 - **Library:** the game you choose fills the screen. Shelves for what you played last, what is almost done and what you
@@ -52,9 +56,10 @@ The name: *ludus*, Latin for game, and the deck you hold them in.
   out. Beside it how rare each one is, when you got it and what is still open, the easiest first. Search by game or by
   achievement
 - **Timeline:** a pile of pictures that goes back to your very first achievement, one for every time you played a game, with the days of each year below it
-- **Captures:** your screenshots on a huge curved screen, by day and night, colour or game, full screen and to download
+- **Captures:** your screenshots and clips on a huge curved screen, by day and night, colour or game, full screen and to download
 - **Friends:** a duel with each of them, game by game, gold where you lead and silver where they do. A weekly duel, and a
-  leaderboard that plays back your whole story
+  leaderboard that plays back your whole story. And every friend has a profile like yours, with their games and a box of
+  their years
 - **Your own notes:** status, rating, finish date and notes for every game. A sync never overwrites them.
 - **With your controller:** all of Ludeck can be used with it, from the sofa too. At the bottom stands which button does what
 - **Your language:** English, German, Spanish, French, Italian, Polish or Brazilian Portuguese
@@ -86,7 +91,8 @@ sign in again.
 Everything stays on your computer. Ludeck talks to Xbox, to the servers its pictures come from, once a day to GitHub to ask for a
 newer version, and to IGDB if you gave it a key for that. When there is a newer version, Ludeck says so: one click fetches it, checks it
 and starts it, and your library stays as it is. Nothing is fetched before you click. There is no account with me, no ads and no tracking. The **Sync** button makes a dated
-backup of your library once a day and keeps the last seven. Your sign-in is in the same folder, so don't pass it on.
+backup of your library once a day and keeps the last seven. Your sign-in is in the same folder, and Windows
+locks it: only you on this computer can read it. Your games and notes are not locked, so don't pass the folder on.
 
 If you would rather not sign in, a free key from [OpenXBL](https://xbl.io) works too, with 150 requests an hour.
 
