@@ -87,15 +87,17 @@ Stelle der alten. Deine Bibliothek bleibt. Ab dann reicht ein Klick.
 
 Dein Passwort gibst du auf Microsofts eigener Seite ein. Ludeck sieht es nie und liest nur. Wie das geht, kannst du nachprüfen:
 **[der Code der Anmeldung](open)**. Den Zugriff kannst du jederzeit zurücknehmen, in Ludecks Einstellungen oder
-[bei Microsoft](https://account.live.com/consent/Manage). Nach dem Abmelden zeigt Ludeck deine Spiele niemandem mehr, bis du dich
-wieder anmeldest.
+[bei Microsoft](https://account.live.com/consent/Manage). Nach dem Abmelden ist deine Bibliothek
+gesperrt: Nur die Anmeldung mit demselben Xbox-Konto öffnet sie wieder.
 
 Alles bleibt auf deinem Rechner. Ludeck spricht mit Xbox, mit den Servern, von denen die Bilder kommen, einmal am Tag mit GitHub, um nach einer
 neuen Version zu fragen, und mit IGDB, wenn du dafür einen Schlüssel eingetragen hast. Gibt es eine neue Version, sagt Ludeck Bescheid: Ein Klick
-lädt sie, prüft sie und startet sie, deine Bibliothek bleibt, wie sie ist. Ohne deinen Klick wird nichts geladen. Es gibt kein Konto bei mir, keine Werbung und kein Tracking.
-Der Knopf **Abgleichen** legt einmal am Tag eine Sicherung deiner Bibliothek an und behält die letzten sieben. Deine Anmeldung liegt im
-selben Ordner, und Windows verschlüsselt sie: Nur du an diesem Rechner kannst sie lesen. Deine Spiele und Notizen sind nicht verschlüsselt,
-gib den Ordner also nicht weiter.
+lädt sie, prüft sie und startet sie, deine Bibliothek bleibt, wie sie ist. Ohne deinen Klick wird nichts geladen. Was Ludeck von selbst fragt, bei GitHub oder Xbox, kannst du in den
+Einstellungen abschalten. Es gibt kein Konto bei mir, keine Werbung und kein Tracking.
+Der Knopf **Abgleichen** legt einmal am Tag eine Sicherung deiner Bibliothek an und behält die letzten sieben.
+
+Deine Bibliothek ist verschlüsselt, samt Notizen, Freunden und Anmeldung. Wer die Festplatte ausbaut oder den Ordner kopiert, kann nichts davon
+lesen. Du selbst kannst ihn auf einen neuen Rechner mitnehmen: Melde dich dort mit Xbox an, und alles ist wieder da.
 
 Willst du dich nicht anmelden, geht auch ein kostenloser Schlüssel von [OpenXBL](https://xbl.io), mit 150 Abfragen pro Stunde.
 

@@ -85,14 +85,17 @@ library stays. From now on a click is enough.
 
 You type your password on Microsoft's own page; Ludeck never sees it and only reads. How that works is there to be checked:
 **[the code of the sign-in](open)**. You can take the access back at any time, in Ludeck's settings or
-[at Microsoft](https://account.live.com/consent/Manage). Once you have signed out, Ludeck shows your games to nobody until you
-sign in again.
+[at Microsoft](https://account.live.com/consent/Manage). Once you have signed out, your library is locked:
+only signing in with the same Xbox account opens it again.
 
 Everything stays on your computer. Ludeck talks to Xbox, to the servers its pictures come from, once a day to GitHub to ask for a
 newer version, and to IGDB if you gave it a key for that. When there is a newer version, Ludeck says so: one click fetches it, checks it
-and starts it, and your library stays as it is. Nothing is fetched before you click. There is no account with me, no ads and no tracking. The **Sync** button makes a dated
-backup of your library once a day and keeps the last seven. Your sign-in is in the same folder, and Windows
-locks it: only you on this computer can read it. Your games and notes are not locked, so don't pass the folder on.
+and starts it, and your library stays as it is. Nothing is fetched before you click. What Ludeck asks by
+itself, GitHub or Xbox, can be switched off in the settings. There is no account with me, no ads and no tracking. The **Sync** button makes a dated
+backup of your library once a day and keeps the last seven.
+
+Your library is encrypted, with your notes, friends and sign-in. Whoever takes the disk out or copies the folder can read none of it. You
+yourself can take the folder to a new computer: sign in with Xbox there, and everything is back.
 
 If you would rather not sign in, a free key from [OpenXBL](https://xbl.io) works too, with 150 requests an hour.
 

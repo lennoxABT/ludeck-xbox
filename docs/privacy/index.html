@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy: what Ludeck reads, and where it stays</title>
+<meta name="description" content="Ludeck runs on your computer, and what it shows stays there. Nothing goes to its maker.">
+<link rel="canonical" href="https://lennoxabt.github.io/ludeck-xbox/privacy/">
+<link rel="alternate" hreflang="en" href="https://lennoxabt.github.io/ludeck-xbox/privacy/"><link rel="alternate" hreflang="de" href="https://lennoxabt.github.io/ludeck-xbox/de/privacy/"><link rel="alternate" hreflang="x-default" href="https://lennoxabt.github.io/ludeck-xbox/privacy/">
+<meta property="og:type" content="website"><meta property="og:title" content="Privacy: what Ludeck reads, and where it stays">
+<meta property="og:description" content="Ludeck runs on your computer, and what it shows stays there. Nothing goes to its maker.">
+<meta property="og:image" content="https://lennoxabt.github.io/ludeck-xbox/site/share.jpg"><meta property="og:url" content="https://lennoxabt.github.io/ludeck-xbox/privacy/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#030406">
+<link rel="icon" href="../site/logo.svg" type="image/svg+xml">
+<link rel="preload" href="../site/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site/site.css">
+<script>if (window.WebGL2RenderingContext && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('is-live');</script>
+</head>
+<body class="plain">
+<header class="top">
+    <a class="word" href="../">ludeck</a>
+    <nav>
+        <a href="../#trailer">Video</a>
+        <a href="../changes/">What's new</a>
+        <a href="https://github.com/lennoxABT/ludeck-xbox">GitHub</a>
+        <a href="../de/privacy/" hreflang="de" lang="de">Deutsch</a>
+        <a class="tab" href="../dashboard/">Your Xbox dashboard</a>
+    </nav>
+</header>
+
+<main>
+<h1>Privacy</h1>
+<p class="lead">Ludeck is a program on your own computer, and what it shows stays there. Nothing goes to me, its maker: I have no server, you have no account with me, there is no advertising, and Ludeck tells nobody what you do.</p>
+
+<section>
+<h2>What Ludeck reads</h2>
+<p>Once you have signed in with Xbox, Ludeck asks Xbox for what your account may see:</p>
+<ul>
+    <li>your gamertag, your picture and your Gamerscore,</li>
+    <li>your games with hours, achievements and statistics,</li>
+    <li>your screenshots and clips,</li>
+    <li>your friends on Xbox: name, picture, Gamerscore, whether they are playing, and their games, hours and achievements, as far as their own Xbox settings show them to you.</li>
+</ul>
+<p>It only reads and changes nothing at Xbox. You type your password on Microsoft’s own page; Ludeck never sees it. What you write in Ludeck yourself, such as notes and ratings, is kept as well.</p>
+</section>
+
+<section>
+<h2>Where it is kept</h2>
+<p>In one folder on your computer. Which one stands at the very bottom of Ludeck’s settings. Up to seven older copies of your library lie in it too, in case something breaks.</p>
+<p>Your library is encrypted: your games, notes, ratings, friends and your sign-in. Whoever takes the disk out, copies the folder or uses another Windows account on this computer can read none of it.</p>
+<p>As long as you are signed in to Ludeck, it opens without asking, and so does whatever else runs under your own Windows account. Windows guards the key during that time, so it is as safe as your Windows password. Two things beside the library are not encrypted during that time: small copies of the pictures Ludeck has shown, those of your captures too, and a log of when it ran, without names and games.</p>
+<p>Once you sign out, the pictures and the log are deleted, and the library is locked. Only signing in with the same Xbox account opens it again, on this computer or on another one you take the folder to. (If you use a key from OpenXBL instead, only that same key opens it, and no other.) For that Microsoft gives Ludeck a number that belongs to your account; it stands in the encrypted library and nowhere else. I have no second key and cannot open it for you.</p>
+<p>If a library from Ludeck 1.3 is not encrypted yet, the settings say so, and signing in once more changes that.</p>
+</section>
+
+<section>
+<h2>Whom Ludeck talks to</h2>
+<ul>
+    <li><b>Microsoft and Xbox:</b> for signing in, for everything named above, and for the games’ pictures.</li>
+    <li><b>GitHub:</b> once a day, to ask whether there is a newer version. The edition from the Microsoft Store does not do that, there the Store takes care of it.</li>
+    <li><b>IGDB, a service by Twitch:</b> only if you enter a key for it. Then it gets the names of your games, to find out how long they take.</li>
+    <li><b>OpenXBL:</b> only if you use a key from there instead of signing in with Xbox. Then the questions to Xbox go through that service.</li>
+</ul>
+<p>By itself Ludeck asks Xbox every two hours while it runs, and when you open a page half an hour after the last time; what your friends are doing it asks every half hour. Both, the question to GitHub and the one to Xbox, can be switched off in the settings under “By itself”. Then nothing is asked until you click. Opening a page counts as a click: pictures it has not got yet are fetched for it. While you are signed out, Ludeck asks nobody.</p>
+<p>Each of them sees your IP address, as with every page you open, and has its own rules. Ludeck’s window is drawn by WebView2, a part of Windows: whether Microsoft learns anything from that is up to your Windows settings.</p>
+<p>If you take Ludeck from the Microsoft Store, Microsoft shows me figures about it: how often it was installed and whether it crashed, not who you are.</p>
+<p>Nothing is sold, and nothing is passed on to anybody else. A picture you save from your years lies where you put it, and no friend is in it.</p>
+</section>
+
+<section>
+<h2>How to delete everything</h2>
+<ol>
+    <li>In Ludeck’s settings choose “Sign out”, and there “Sign out and delete everything”. Your library, its copies, all pictures and the sign-in are gone at once. If somebody else has signed in to the same Ludeck, their library stays, locked as it is.</li>
+    <li>Remove Ludeck: the edition from the Microsoft Store in Windows’ settings under “Apps”, the one from this website by quitting it beside the clock and deleting Ludeck.exe and the folder <code>%LOCALAPPDATA%\Ludeck</code>. If you had that one before the edition from the Store, its folder still has a library of its own.</li>
+</ol>
+<p>At any time you can also take Ludeck’s access away <a href="https://account.live.com/consent/Manage">at Microsoft</a>.</p>
+</section>
+
+<section>
+<h2>Questions</h2>
+<p>Ask them <a href="https://github.com/lennoxABT/ludeck-xbox/issues">on GitHub</a>. Everybody can read along there, so leave out anything private.</p>
+<p>As of January 2, 2027, for Ludeck 1.4.</p>
+</section>
+</main>
+
+<footer>
+    <p class="by">Made with love by <a href="https://github.com/lennoxABT">lennoxABT</a></p>
+    <p><a href="https://github.com/lennoxABT/ludeck-xbox/blob/main/LICENSE">Free to use, not to copy</a>. <a href="../privacy/">Privacy</a>. <a href="../de/privacy/" hreflang="de" lang="de">Diese Seite auf Deutsch</a></p>
+    <p>Not affiliated with Microsoft. Xbox is a trademark of Microsoft; the games' names, covers and pictures belong to their owners and are shown as they appear in a player's library.</p>
+    <p>The controller's 3D model is <a href="https://sketchfab.com/3d-models/xbox-elite-controller-32aad0ff25f7446b8afe649ea3cc9e43">“Xbox Elite Controller”</a> by Rusfort, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, with ludeck's logo and colours.</p>
+    <p>This page sets no cookies and loads nothing from third parties. What you type stays in your browser. It is hosted by GitHub, which sees your IP address when you open it.</p>
+</footer>
+
+
+</body>
+</html>

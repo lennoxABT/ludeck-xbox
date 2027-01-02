@@ -42,6 +42,10 @@ async def close_client() -> None:
         _client = None
 
 
+def forget() -> None:
+    _calls.clear()
+
+
 def _where(endpoint: str, body: dict | None, xuid: str) -> tuple[str, int, dict | None]:
     """→ (address, version of the contract, body). With a body it is a POST."""
     path, _, query = endpoint.partition("?")
